@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+  <defs>
+    <radialGradient id="g1" cx="18%" cy="20%" r="60%"><stop offset="0" stop-color="#6d6d7a" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="85%" cy="90%" r="55%"><stop offset="0" stop-color="#9a9aa8" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9b9c6"/></linearGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9c9cab"/></linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="28" fill="#08080b"/>
+  <rect width="1280" height="420" rx="28" fill="url(#g1)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#g2)"/>
+  <!-- faint timeline -->
+  <g opacity=".22" stroke="#fff" stroke-width="1">
+    <path d="M60 360H1220"/><path d="M60 372v-8M120 372v-6M180 372v-6M240 372v-8M300 372v-6M360 372v-6M420 372v-8M480 372v-6M540 372v-6M600 372v-8M660 372v-6M720 372v-6M780 372v-8M840 372v-6M900 372v-6M960 372v-8M1020 372v-6M1080 372v-6M1140 372v-8M1200 372v-6"/>
+  </g>
+  <g opacity=".5">
+    <rect x="60" y="300" width="300" height="38" rx="8" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".18"/>
+    <rect x="368" y="300" width="210" height="38" rx="8" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".15"/>
+    <rect x="586" y="300" width="380" height="38" rx="8" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".18"/>
+    <rect x="974" y="300" width="246" height="38" rx="8" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/>
+    <path d="M60 252 q20 -18 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#5eead4" stroke-opacity=".0"/>
+  </g>
+  <!-- glass card -->
+  <rect x="60" y="54" width="1160" height="220" rx="26" fill="url(#glass)" stroke="#fff" stroke-opacity=".16"/>
+  <!-- logo -->
+  <g transform="translate(108 104)">
+    <rect width="120" height="120" rx="30" fill="#141419" stroke="#fff" stroke-opacity=".22"/>
+    <path d="M34 88V32l52 56V32" fill="none" stroke="url(#logo)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="270" y="152" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="url(#txt)" letter-spacing="-2">Nexa Studio</text>
+  <text x="272" y="198" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#c9c9d4">The free creative suite: edit, design, animate. No subscriptions, no watermarks.</text>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e9e9ef">
+    <rect x="272" y="220" width="96" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2"/><text x="320" y="240" text-anchor="middle">ClipKit</text>
+    <rect x="376" y="220" width="112" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2"/><text x="432" y="240" text-anchor="middle">DesignLab</text>
+    <rect x="496" y="220" width="104" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2"/><text x="548" y="240" text-anchor="middle">CutRoom</text>
+    <rect x="608" y="220" width="132" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2"/><text x="674" y="240" text-anchor="middle">MotionForge</text>
+    <rect x="748" y="220" width="100" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".2"/><text x="798" y="240" text-anchor="middle">VeloCut</text>
+    <rect x="856" y="220" width="116" height="30" rx="15" fill="#fff" fill-opacity=".95"/><text x="914" y="240" text-anchor="middle" fill="#000">✦ AI Editor</text>
+  </g>
+  <text x="1220" y="398" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#8a8a96">Windows · macOS · 100% free</text>
+</svg>
